@@ -1,16 +1,45 @@
-*.iml
-.gradle
-/local.properties
-/.idea
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Built application files
 *.apk
+*.aar
 *.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
 *.dex
+
+# Java class files
 *.class
+
+# Generated files
 bin/
 gen/
 out/
+build/
+.gradle/
+
+# Gradle files
+.gradle
+/local.properties
+
+# Android Studio
+/.idea
+*.iml
+.DS_Store
+
+# External native build
+.externalNativeBuild
+.cxx
+
+# Captures folder
+/captures
+
+# Keystore files
+*.jks
+*.keystore
+
+# Version control
+.git/
+
+# Android Profiling
+*.hprof
+
