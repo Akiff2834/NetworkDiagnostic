@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Network Diagnostics</string>
+    
+    <!-- Main Activity -->
+    <string name="start_monitoring">Start Monitoring</string>
+    <string name="stop_monitoring">Stop Monitoring</string>
+    <string name="network_status">Network Status</string>
+    <string name="server_label">Server:</string>
+    <string name="current_latency">Current Latency</string>
+    <string name="avg_latency">Avg</string>
+    <string name="min_latency">Min</string>
+    <string name="max_latency">Max</string>
+    <string name="latency_graph">Latency Graph (Last 60 Pings)</string>
+    <string name="event_log">Event Log</string>
+    <string name="no_events">No events recorded</string>
+    
+    <!-- Network types -->
+    <string name="wifi">WiFi</string>
+    <string name="mobile_data">Mobile Data</string>
+    <string name="ethernet">Ethernet</string>
+    <string name="no_connection">No Connection</string>
+    <string name="unknown">Unknown</string>
+    
+    <!-- Status messages -->
+    <string name="monitoring_active">Monitoring Active</string>
+    <string name="monitoring_stopped">Monitoring Stopped</string>
+    <string name="connecting">Connecting…</string>
+    <string name="ms_format">%d ms</string>
+    <string name="ping_timeout">Timeout</string>
+    
+    <!-- Permissions -->
+    <string name="permission_required">Network permissions required</string>
+</resources>
